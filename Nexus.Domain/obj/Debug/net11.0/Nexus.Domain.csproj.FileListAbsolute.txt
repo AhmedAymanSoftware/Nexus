@@ -1,0 +1,12 @@
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\bin\Debug\net11.0\Nexus.Domain.deps.json
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\bin\Debug\net11.0\Nexus.Domain.dll
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\bin\Debug\net11.0\Nexus.Domain.pdb
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\Nexus.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\Nexus.Domain.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\Nexus.Domain.AssemblyInfo.cs
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\Nexus.Domain.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\Nexus.Domain.dll
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\refint\Nexus.Domain.dll
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\Nexus.Domain.pdb
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\ref\Nexus.Domain.dll
+C:\Users\dell\source\repos\E-commerce\Nexus.Domain\obj\Debug\net11.0\Nexus.Do.0DF60422.Up2Date

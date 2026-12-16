@@ -1,0 +1,12 @@
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\bin\Debug\net10.0\Nexus.Infrastructure.deps.json
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\bin\Debug\net10.0\Nexus.Infrastructure.dll
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\bin\Debug\net10.0\Nexus.Infrastructure.pdb
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\Nexus.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\Nexus.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\Nexus.Infrastructure.AssemblyInfo.cs
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\Nexus.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\Nexus.Infrastructure.dll
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\refint\Nexus.Infrastructure.dll
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\Nexus.Infrastructure.pdb
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\ref\Nexus.Infrastructure.dll
+C:\Users\dell\source\repos\E-commerce\Nexus.Infrastructure\obj\Debug\net10.0\Nexus.In.24294F3D.Up2Date

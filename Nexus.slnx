@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Nexus.API/Nexus.API.csproj" />
+  <Project Path="Nexus.Application/Nexus.Application.csproj" />
+  <Project Path="Nexus.Domain/Nexus.Domain.csproj" Id="c7f4b99e-9ae1-410f-8e94-4cac4b28071f" />
+  <Project Path="Nexus.Infrastructure/Nexus.Infrastructure.csproj" />
+</Solution>

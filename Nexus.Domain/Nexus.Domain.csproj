@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Modules\Cart\Carts\" />
+    <Folder Include="Modules\Catalog\Categories\" />
+    <Folder Include="Modules\Catalog\Products\Events\" />
+    <Folder Include="Modules\Catalog\ValueObjects\" />
+    <Folder Include="Modules\Identity\ValueObjects\" />
+    <Folder Include="Modules\Identity\Users\Events\" />
+    <Folder Include="Modules\Identity\VerificationCodes\" />
+    <Folder Include="Modules\Inventory\Inventories\" />
+    <Folder Include="Modules\Inventory\Warehouses\" />
+    <Folder Include="Modules\Inventory\Reservations\" />
+    <Folder Include="Modules\Ordering\Services\" />
+    <Folder Include="Modules\Ordering\ValueObjects\" />
+    <Folder Include="Modules\Ordering\Orders\Events\" />
+    <Folder Include="Modules\Payments\Payments\Events\" />
+    <Folder Include="Modules\Promotions\Coupons\" />
+    <Folder Include="Modules\Promotions\Promotions\" />
+    <Folder Include="Modules\Returns\ReturnRequests\Events\" />
+    <Folder Include="Modules\Reviews\Reviews\Events\" />
+    <Folder Include="Modules\Shipping\Shipments\Events\" />
+  </ItemGroup>
+
+</Project>
