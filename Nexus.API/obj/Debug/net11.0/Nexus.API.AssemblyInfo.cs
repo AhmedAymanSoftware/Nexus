@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Nexus.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad9be8d9ce0893f22327616157033dd314614e11")]
 [assembly: System.Reflection.AssemblyProductAttribute("Nexus.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Nexus.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

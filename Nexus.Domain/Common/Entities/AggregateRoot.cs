@@ -2,18 +2,19 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
+using Nexus.Domain.Common.Events;
 
 namespace Nexus.Domain.Common.Entities
 {
     public abstract class AggregateRoot<TId> : Entity<TId> where TId : notnull
     {
-        private readonly List<IDomainEvent> _domainEvents = [];
-        public IReadOnlyCollection<IDomainEvent> DomainEvents => _domainEvents.AsReadOnly();
+        private readonly List<DomainEvent> _domainEvents = [];
+        public IReadOnlyCollection<DomainEvent> DomainEvents => _domainEvents.AsReadOnly();
 
         protected AggregateRoot() { }
 
         protected AggregateRoot(TId id) : base(id) { }
-        protected void RaiseDomainEvent(IDomainEvent domainEvent)
+        protected void RaiseDomainEvent(DomainEvent domainEvent)
         {
             _domainEvents.Add(domainEvent);
         }

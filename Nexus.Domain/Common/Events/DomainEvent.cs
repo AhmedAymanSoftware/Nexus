@@ -5,7 +5,7 @@ using System.Text;
 
 namespace Nexus.Domain.Common.Events;
 
-public abstract record DomainEvent : IDomainEvent
+public abstract record DomainEvent 
 {
     public Guid Id { get; init; } = Guid.NewGuid();
 

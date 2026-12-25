@@ -1,0 +1,11 @@
+# IDE
+.vs/
+.vscode/
+
+# Build outputs
+obj/
+bin/
+
+# NuGet
+packages/
+*.nupkg
