@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Text;
 using Nexus.Domain.Common.Enums;
 using Nexus.Domain.Common.Results;
@@ -85,6 +86,7 @@ namespace Nexus.Domain.Common.ValueObjects
             yield return Amount;
             yield return Currency;
         }
+        public override string ToString() => $"{Amount.ToString("0.00",CultureInfo.InvariantCulture)} {Currency}";
         private Result EnsureSameCurrency(Money other)
         {
             if(Currency!=other.Currency)
