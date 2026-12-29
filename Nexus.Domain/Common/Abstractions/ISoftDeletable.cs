@@ -6,8 +6,8 @@ namespace Nexus.Domain.Common.Abstractions
 {
     public interface ISoftDeletable
     {
-        bool IsDeleted { get; set; }
+       public bool IsDeleted { get;}
 
-        DateTimeOffset? DeletedAt { get; set; }
+       public DateTimeOffset? DeletedAtUtc { get; }
     }
 }

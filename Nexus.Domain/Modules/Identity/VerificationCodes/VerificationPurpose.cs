@@ -4,7 +4,11 @@ using System.Text;
 
 namespace Nexus.Domain.Modules.Identity.VerificationCodes
 {
-    internal class VerificationPurpose
+    public enum VerificationPurpose
     {
+        EmailConfirmation = 1,
+        PhoneConfirmation = 2,
+        PasswordReset = 3,
+        TwoFactorLogin = 4
     }
 }
